@@ -1,0 +1,15 @@
+[project]
+name = "voxnote"
+version = "0.6.0"
+description = "Local speech recorder and transcription desktop application"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
